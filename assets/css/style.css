@@ -821,9 +821,10 @@ a {
 }
 
 .team-grid-full {
-  grid-template-columns: repeat(4, 1fr);
-  max-width: 1200px;
+  grid-template-columns: repeat(5, 1fr);
+  max-width: 1400px;
   margin: 0 auto;
+  gap: 1.4rem;
 }
 
 .team-grid-founders {

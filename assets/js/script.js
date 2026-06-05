@@ -2,40 +2,49 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ─── Team member data ───
     const teamData = {
-        '1': {
+        'abdul-khaliq-founder': {
             name: 'Abdul Khaliq Bhatti',
             role: 'Founder & Senior Developer',
-            img: 'assets/images/1.png',
+            img: 'assets/images/abdul-khaliq-founder.png',
             tags: ['PHP Developer', 'Research Writer', 'Researcher'],
             bio: 'Leading development with deep expertise in PHP, web architecture, and academic research. Passionate about building scalable solutions and original research content.',
             email: 'abdulkhaliqb338@gmail.com',
             phone: '+92 304 398 6756'
         },
-        '2': {
+        'abdul-qudoos-cofounder': {
             name: 'Abdul Qudoos Mastoi',
             role: 'Co-Founder & Senior Developer',
-            img: 'assets/images/2.png',
+            img: 'assets/images/abdul-qudoos-cofounder.png',
             tags: ['Laravel Developer', 'Researcher', 'Research Writer'],
             bio: 'Co-founder driving innovation in Laravel development and academic research. Expert in backend systems and delivering plagiarism-free research papers.',
             email: 'abdulqudoosmastoi50@gmail.com',
             phone: '+92 304 398 6756'
         },
-        '3': {
+        'muhammad-mubashir-creative': {
             name: 'Muhammad Mubashir',
             role: 'Senior Video Editor & Social Media Expert',
-            img: 'assets/images/3.png',
+            img: 'assets/images/muhammad-mubashir-creative.png',
             tags: ['Video Editing', 'Social Media', 'Content Strategy'],
             bio: 'Creative force behind our visual content. Expert in video production, editing, and social media strategy to amplify your brand\'s digital presence.',
             email: 'mubashir@kqsoftwaresolutions.com',
             phone: '+92 304 398 6756'
         },
-        '4': {
+        'muhammad-furqan-marketing': {
             name: 'Muhammad Furqan',
             role: 'Marketing Expert & Creative Team',
-            img: 'assets/images/4.png',
+            img: 'assets/images/muhammad-furqan-marketing.png',
             tags: ['Marketing', 'Content Strategy', 'Branding'],
             bio: 'Creative marketing strategist driving brand growth and digital presence with innovative campaigns.',
             email: 'furqan@kqsoftwaresolutions.com',
+            phone: '+92 304 398 6756'
+        },
+        'hasnain-raheem-fullstack': {
+            name: 'Hasnain Raheem',
+            role: 'Full-Stack Developer & Sales Expert',
+            img: 'assets/images/hasnain-raheem-fullstack.jpeg',
+            tags: ['Web Development', 'Front-End', 'Back-End', 'Data Analytics', 'Sales'],
+            bio: 'Recent IT graduate with hands-on experience in web application development and data analytics. Meta-certified Full-Stack developer with strong skills in web development, data-driven decision making, and problem-solving.',
+            email: 'hasnain@kqsoftwaresolutions.com',
             phone: '+92 304 398 6756'
         }
     };
