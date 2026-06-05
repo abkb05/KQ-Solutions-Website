@@ -1299,11 +1299,10 @@ a {
 
 /* Social Links */
 .social-links-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1.6rem;
-  max-width: 860px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.2rem;
+  max-width: 980px;
   margin: 0 auto;
 }
 
@@ -1311,36 +1310,39 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.7rem;
-  padding: 2.2rem 1.5rem 1.6rem;
-  background: linear-gradient(180deg, #ffffff 0%, #fafaf6 100%);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  min-width: 130px;
-  transition: all 0.45s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  justify-content: center;
+  gap: 0.85rem;
+  padding: 2rem 1rem;
+  background: linear-gradient(160deg, #ffffff 0%, #faf8f1 100%);
+  border: 1px solid var(--gold-border);
+  border-radius: 18px;
+  transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
   text-decoration: none;
   position: relative;
   overflow: hidden;
+  min-height: 175px;
 }
 
 .social-link-card::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.5s;
+  inset: 0;
+  background: linear-gradient(160deg, var(--gold-pale) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
 }
 
 .social-link-card::after {
   content: '';
   position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 50% 0%, rgba(201, 162, 39, 0.08) 0%, transparent 60%);
+  inset: -1px;
+  border-radius: 18px;
+  padding: 1.5px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
   opacity: 0;
   transition: opacity 0.4s;
   pointer-events: none;
@@ -1348,14 +1350,11 @@ a {
 
 .social-link-card:hover {
   transform: translateY(-10px);
-  border-color: var(--gold);
-  box-shadow:
-    0 25px 50px rgba(13, 27, 62, 0.18),
-    0 0 0 1px rgba(201, 162, 39, 0.15);
+  box-shadow: 0 25px 50px rgba(13, 27, 62, 0.15);
 }
 
 .social-link-card:hover::before {
-  transform: scaleX(1);
+  opacity: 1;
 }
 
 .social-link-card:hover::after {
@@ -1363,49 +1362,50 @@ a {
 }
 
 .social-icon {
-  width: 60px;
-  height: 60px;
+  width: 62px;
+  height: 62px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  font-size: 1.6rem;
   color: #fff;
-  transition: all 0.45s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
   position: relative;
   z-index: 1;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
 }
 
 .social-link-card:hover .social-icon {
-  transform: scale(1.15) translateY(-2px);
+  transform: scale(1.1) rotate(-5deg);
 }
 
 .social-link-card[aria-label="Facebook"]:hover .social-icon {
-  box-shadow: 0 8px 28px rgba(24, 119, 242, 0.55), 0 0 35px rgba(24, 119, 242, 0.35);
+  box-shadow: 0 10px 30px rgba(24, 119, 242, 0.55), 0 0 40px rgba(24, 119, 242, 0.35);
 }
 .social-link-card[aria-label="Instagram"]:hover .social-icon {
-  box-shadow: 0 8px 28px rgba(228, 64, 95, 0.55), 0 0 35px rgba(228, 64, 95, 0.35);
+  box-shadow: 0 10px 30px rgba(228, 64, 95, 0.55), 0 0 40px rgba(228, 64, 95, 0.35);
 }
 .social-link-card[aria-label="TikTok"]:hover .social-icon {
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5), 0 0 35px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 40px rgba(0, 0, 0, 0.25);
 }
 .social-link-card[aria-label="LinkedIn"]:hover .social-icon {
-  box-shadow: 0 8px 28px rgba(10, 102, 194, 0.55), 0 0 35px rgba(10, 102, 194, 0.35);
+  box-shadow: 0 10px 30px rgba(10, 102, 194, 0.55), 0 0 40px rgba(10, 102, 194, 0.35);
 }
 .social-link-card[aria-label="WhatsApp"]:hover .social-icon {
-  box-shadow: 0 8px 28px rgba(37, 211, 102, 0.55), 0 0 35px rgba(37, 211, 102, 0.35);
+  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.55), 0 0 40px rgba(37, 211, 102, 0.35);
 }
 
 .social-name {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: 0.78rem;
+  font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   color: var(--navy);
   transition: color 0.3s;
   position: relative;
   z-index: 1;
+  font-family: "Playfair Display", serif;
 }
 
 .social-link-card:hover .social-name {
@@ -1414,14 +1414,15 @@ a {
 
 .social-handle {
   font-size: 0.62rem;
-  color: var(--text-light);
+  color: var(--text-muted);
   transition: color 0.3s;
   position: relative;
   z-index: 1;
+  font-weight: 500;
 }
 
 .social-link-card:hover .social-handle {
-  color: var(--text-muted);
+  color: var(--text-body);
 }
 
 /* Footer */
@@ -1797,6 +1798,9 @@ a {
   .team-grid-members {
     grid-template-columns: repeat(2, 1fr) !important;
   }
+  .social-links-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
   .footer-content {
     grid-template-columns: repeat(2, 1fr);
     gap: 2.5rem;
@@ -1842,6 +1846,9 @@ a {
     max-width: 380px !important;
     margin: 2.5rem auto 0 !important;
     gap: 1.5rem;
+  }
+  .social-links-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
   .team-card {
     padding: 2rem 1.5rem;
