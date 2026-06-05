@@ -1,5 +1,103 @@
 document.addEventListener('DOMContentLoaded', function () {
 
+    // ─── Team member data ───
+    const teamData = {
+        'abdul-khaliq-founder': {
+            name: 'Abdul Khaliq Bhatti',
+            role: 'Founder & Senior Developer',
+            img: 'assets/images/abdul-khaliq-founder.png',
+            tags: ['PHP Developer', 'Research Writer', 'Researcher'],
+            bio: 'Leading development with deep expertise in PHP, web architecture, and academic research. Passionate about building scalable solutions and original research content.',
+            email: 'abdulkhaliqb338@gmail.com',
+            phone: '+92 304 398 6756'
+        },
+        'abdul-qudoos-cofounder': {
+            name: 'Abdul Qudoos Mastoi',
+            role: 'Co-Founder & Senior Developer',
+            img: 'assets/images/abdul-qudoos-cofounder.png',
+            tags: ['Laravel Developer', 'Researcher', 'Research Writer'],
+            bio: 'Co-founder driving innovation in Laravel development and academic research. Expert in backend systems and delivering plagiarism-free research papers.',
+            email: 'abdulqudoosmastoi50@gmail.com',
+            phone: '+92 304 398 6756'
+        },
+        'muhammad-mubashir-creative': {
+            name: 'Muhammad Mubashir',
+            role: 'Senior Video Editor & Social Media Expert',
+            img: 'assets/images/muhammad-mubashir-creative.png',
+            tags: ['Video Editing', 'Social Media', 'Content Strategy'],
+            bio: 'Creative force behind our visual content. Expert in video production, editing, and social media strategy to amplify your brand\'s digital presence.',
+            email: 'mubashir@kqsoftwaresolutions.com',
+            phone: '+92 304 398 6756'
+        },
+        'muhammad-furqan-marketing': {
+            name: 'Muhammad Furqan',
+            role: 'Marketing Expert & Creative Team',
+            img: 'assets/images/muhammad-furqan-marketing.png',
+            tags: ['Marketing', 'Content Strategy', 'Branding'],
+            bio: 'Creative marketing strategist driving brand growth and digital presence with innovative campaigns.',
+            email: 'furqan@kqsoftwaresolutions.com',
+            phone: '+92 304 398 6756'
+        }
+    };
+
+    // ─── Team Profile Modal ───
+    const modal = document.getElementById('teamModal');
+    const modalOverlay = document.getElementById('teamModalOverlay');
+    const modalClose = document.getElementById('teamModalClose');
+    const modalBody = document.getElementById('teamModalBody');
+
+    function openProfile(key) {
+        const member = teamData[key];
+        if (!member) return;
+
+        const tagsHTML = member.tags.map(function (t) {
+            return '<span class="team-role-tag" style="border-color:rgba(201,162,39,0.3);color:var(--gold);background:rgba(201,162,39,0.08)">' + t + '</span>';
+        }).join('');
+
+        modalBody.innerHTML =
+            '<div class="team-modal-profile">' +
+            '<div class="team-modal-avatar"><img src="' + member.img + '" alt="' + member.name + '"></div>' +
+            '<h2>' + member.name + '</h2>' +
+            '<span class="team-modal-role">' + member.role + '</span>' +
+            '<div class="team-modal-tags">' + tagsHTML + '</div>' +
+            '<p class="team-modal-bio">' + member.bio + '</p>' +
+            '<div class="team-modal-links">' +
+            '<a href="mailto:' + member.email + '" class="btn btn-primary" style="padding:10px 22px;font-size:0.7rem"><i class="fas fa-envelope"></i> Email</a>' +
+            '<a href="https://wa.me/923043986756" class="btn btn-gold" style="padding:10px 22px;font-size:0.7rem"><i class="fab fa-whatsapp"></i> WhatsApp</a>' +
+            '</div>' +
+            '</div>';
+
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeProfile() {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    if (modal && modalOverlay && modalClose) {
+        modalOverlay.addEventListener('click', closeProfile);
+        modalClose.addEventListener('click', closeProfile);
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeProfile();
+        });
+
+        // Attach click to all team cards
+        document.querySelectorAll('.team-card').forEach(function (card) {
+            card.addEventListener('click', function (e) {
+                if (e.target.closest('.team-contacts') || e.target.closest('.team-contact')) return;
+                var img = this.querySelector('.team-avatar-img');
+                if (img) {
+                    var src = img.getAttribute('src');
+                    var key = src.replace('assets/images/', '').replace('.png', '');
+                    openProfile(key);
+                }
+            });
+        });
+    }
+
     // ─── Mobile nav toggle ───
     const navToggle = document.getElementById('navToggle');
     const navLinks = document.getElementById('navLinks');
