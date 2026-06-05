@@ -2,37 +2,37 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ─── Team member data ───
     const teamData = {
-        'abdul-khaliq-founder': {
+        '1': {
             name: 'Abdul Khaliq Bhatti',
             role: 'Founder & Senior Developer',
-            img: 'assets/images/abdul-khaliq-founder.png',
+            img: 'assets/images/1.png',
             tags: ['PHP Developer', 'Research Writer', 'Researcher'],
             bio: 'Leading development with deep expertise in PHP, web architecture, and academic research. Passionate about building scalable solutions and original research content.',
             email: 'abdulkhaliqb338@gmail.com',
             phone: '+92 304 398 6756'
         },
-        'abdul-qudoos-cofounder': {
+        '2': {
             name: 'Abdul Qudoos Mastoi',
             role: 'Co-Founder & Senior Developer',
-            img: 'assets/images/abdul-qudoos-cofounder.png',
+            img: 'assets/images/2.png',
             tags: ['Laravel Developer', 'Researcher', 'Research Writer'],
             bio: 'Co-founder driving innovation in Laravel development and academic research. Expert in backend systems and delivering plagiarism-free research papers.',
             email: 'abdulqudoosmastoi50@gmail.com',
             phone: '+92 304 398 6756'
         },
-        'muhammad-mubashir-creative': {
+        '3': {
             name: 'Muhammad Mubashir',
             role: 'Senior Video Editor & Social Media Expert',
-            img: 'assets/images/muhammad-mubashir-creative.png',
+            img: 'assets/images/3.png',
             tags: ['Video Editing', 'Social Media', 'Content Strategy'],
             bio: 'Creative force behind our visual content. Expert in video production, editing, and social media strategy to amplify your brand\'s digital presence.',
             email: 'mubashir@kqsoftwaresolutions.com',
             phone: '+92 304 398 6756'
         },
-        'muhammad-furqan-marketing': {
+        '4': {
             name: 'Muhammad Furqan',
             role: 'Marketing Expert & Creative Team',
-            img: 'assets/images/muhammad-furqan-marketing.png',
+            img: 'assets/images/4.png',
             tags: ['Marketing', 'Content Strategy', 'Branding'],
             bio: 'Creative marketing strategist driving brand growth and digital presence with innovative campaigns.',
             email: 'furqan@kqsoftwaresolutions.com',
