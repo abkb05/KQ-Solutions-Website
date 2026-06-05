@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 var img = this.querySelector('.team-avatar-img');
                 if (img) {
                     var src = img.getAttribute('src');
-                    var key = src.replace('assets/images/', '').replace('.png', '');
+                    var key = src.replace('assets/images/', '').replace(/\.(png|jpe?g|webp)$/i, '');
                     openProfile(key);
                 }
             });
