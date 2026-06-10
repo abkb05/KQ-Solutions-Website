@@ -821,10 +821,10 @@ a {
 }
 
 .team-grid-full {
-  grid-template-columns: repeat(5, 1fr);
-  max-width: 1400px;
+  grid-template-columns: repeat(6, 1fr);
+  max-width: 1600px;
   margin: 0 auto;
-  gap: 1.4rem;
+  gap: 1.2rem;
 }
 
 .team-grid-founders {
@@ -834,7 +834,7 @@ a {
 }
 
 .team-grid-members {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
 }
 
 .team-card {
