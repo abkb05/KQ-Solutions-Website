@@ -15,6 +15,8 @@
     <meta name="robots" content="index, follow" />
     <meta name="language" content="English" />
     <meta name="revisit-after" content="7 days" />
+    <meta name="date" content="2026-06-08" />
+    <meta name="last-modified" content="2026-06-08" />
     <link
       rel="alternate"
       href="https://kqsoftwaresolution.vercel.app/"
@@ -54,12 +56,14 @@
     />
     <link rel="canonical" href="https://kqsoftwaresolution.vercel.app/" />
 
-    <!-- Schema: Organization -->
+    <!-- Schema: Organization (detailed for AEO) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://kqsoftwaresolution.vercel.app/#organization",
         "name": "KQ Software Solutions",
+        "alternateName": "KQ Soft Solutions",
         "url": "https://kqsoftwaresolution.vercel.app/",
         "logo": "https://kqsoftwaresolution.vercel.app/assets/images/kq-logo.webp",
         "image": {
@@ -68,7 +72,23 @@
           "width": 200,
           "height": 200
         },
-        "description": "Software development and research writing services.",
+        "description": "KQ Software Solutions is a Pakistan-based software development and research writing company offering custom software, web development, AI development, agentic AI solutions, thesis writing, dissertation support, academic research, video production, and social media services to clients worldwide.",
+        "foundingDate": "2024",
+        "legalName": "KQ Software Solutions",
+        "slogan": "Smart Solutions, Stronger Future",
+        "foundingLocation": "Nawabshah, Sindh, Pakistan",
+        "founders": [
+          {
+            "@type": "Person",
+            "name": "Abdul Khaliq Bhatti",
+            "jobTitle": "Founder & Senior Developer"
+          },
+          {
+            "@type": "Person",
+            "name": "Abdul Qudoos Mastoi",
+            "jobTitle": "Co-Founder & Senior Developer"
+          }
+        ],
         "sameAs": [
           "https://www.facebook.com/profile.php?id=61590637853625",
           "https://www.instagram.com/kqsoftwaresolutions/",
@@ -79,15 +99,38 @@
         "address": {
           "@type": "PostalAddress",
           "addressCountry": "PK",
-          "addressRegion": "Sindh"
+          "addressRegion": "Sindh",
+          "addressLocality": "Nawabshah"
         },
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "customer service",
           "telephone": "+923043986756",
+          "email": "abdulkhaliqb338@gmail.com",
           "contactOption": "TollFree",
           "areaServed": "Worldwide",
-          "availableLanguage": "English"
+          "availableLanguage": ["English", "Urdu"]
+        },
+        "knowsAbout": [
+          "Software Development",
+          "Web Development",
+          "AI Development",
+          "Agentic AI",
+          "Machine Learning",
+          "Research Writing",
+          "Thesis Writing",
+          "Dissertation Support",
+          "Academic Research",
+          "E-Commerce Development",
+          "Mobile App Development",
+          "PHP/Laravel Development",
+          "Video Production",
+          "Social Media Management"
+        ],
+        "numberOfEmployees": {
+          "@type": "QuantitativeValue",
+          "minValue": 5,
+          "maxValue": 10
         }
       }
     </script>
@@ -97,10 +140,45 @@
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": "https://kqsoftwaresolution.vercel.app/#website",
         "name": "KQ Software Solutions",
         "url": "https://kqsoftwaresolution.vercel.app/",
-        "description": "Software development and research writing services.",
-        "inLanguage": "en"
+        "description": "KQ Software Solutions provides software development, AI development, web development, research writing, thesis assistance, and academic research services worldwide.",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://kqsoftwaresolution.vercel.app/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://kqsoftwaresolution.vercel.app/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <!-- Schema: AboutPage / WebPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "@id": "https://kqsoftwaresolution.vercel.app/#webpage",
+        "name": "KQ Software Solutions – Software Development & Research Writing Services",
+        "url": "https://kqsoftwaresolution.vercel.app/",
+        "description": "KQ Software Solutions is a Pakistan-based software house offering software development, AI development, agentic AI, web development, research writing, thesis assistance, and academic research. Founded by Abdul Khaliq Bhatti and Abdul Qudoos Mastoi.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://kqsoftwaresolution.vercel.app/#website"
+        },
+        "about": {
+          "@id": "https://kqsoftwaresolution.vercel.app/#organization"
+        },
+        "dateModified": "2026-06-08",
+        "significantLink": [
+          "https://kqsoftwaresolution.vercel.app/#services",
+          "https://kqsoftwaresolution.vercel.app/#team",
+          "https://kqsoftwaresolution.vercel.app/#portfolio",
+          "https://kqsoftwaresolution.vercel.app/team.html"
+        ]
       }
     </script>
 
@@ -109,12 +187,25 @@
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
+        "@id": "https://kqsoftwaresolution.vercel.app/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
             "item": "https://kqsoftwaresolution.vercel.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://kqsoftwaresolution.vercel.app/#services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Team",
+            "item": "https://kqsoftwaresolution.vercel.app/team.html"
           }
         ]
       }
@@ -233,6 +324,58 @@
         "description": "AI development, agentic AI solutions, machine learning models, intelligent autonomous agents, and AI-powered automation."
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Web Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "KQ Software Solutions"
+        },
+        "areaServed": "Worldwide",
+        "description": "Custom website design and development using PHP, Laravel, React, and modern front-end technologies. Responsive, SEO-friendly, and performance-optimized."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Mobile App Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "KQ Software Solutions"
+        },
+        "areaServed": "Worldwide",
+        "description": "Cross-platform Android and iOS mobile app development using Flutter. Beautiful interfaces, seamless performance, and scalable architecture."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "E-Commerce Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "KQ Software Solutions"
+        },
+        "areaServed": "Worldwide",
+        "description": "Complete e-commerce solutions with shopping cart, payment gateway integration (Stripe/PayPal), inventory management, and admin panel. Built with Laravel."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Video Production & Social Media",
+        "provider": {
+          "@type": "Organization",
+          "name": "KQ Software Solutions"
+        },
+        "areaServed": "Worldwide",
+        "description": "Professional video editing, video production, content strategy, and social media management to amplify brand presence online."
+      }
+    </script>
 
     <!-- Schema: Product -->
     <script type="application/ld+json">
@@ -255,34 +398,131 @@
       }
     </script>
 
-    <!-- Schema: FAQ -->
+    <!-- Schema: FAQ (expanded for AEO) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
+        "@id": "https://kqsoftwaresolution.vercel.app/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Do you provide plagiarism-free research papers?",
+            "name": "What is KQ Software Solutions?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, all our research papers, theses, and dissertations are 100% human-written, zero AI, and zero plagiarism. We provide plagiarism reports upon request."
+              "text": "KQ Software Solutions is a Pakistan-based software development and research writing company founded by Abdul Khaliq Bhatti and Abdul Qudoos Mastoi. We provide custom software development, AI/agentic AI solutions, web development, mobile apps, thesis writing, research papers, dissertation support, e-commerce development, video production, and social media management services to clients worldwide."
             }
           },
           {
             "@type": "Question",
-            "name": "What technologies do you use for web development?",
+            "name": "Who founded KQ Software Solutions?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We specialize in PHP, Laravel, React, Flutter, MySQL, and modern front-end technologies to build scalable web applications and mobile apps."
+              "text": "KQ Software Solutions was founded by Abdul Khaliq Bhatti (Founder & Senior Developer) and Abdul Qudoos Mastoi (Co-Founder & Senior Developer). Both are based in Nawabshah, Sindh, Pakistan, and bring deep expertise in PHP, Laravel, web architecture, and academic research."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you provide AI development and agentic AI services?",
+            "name": "What services does KQ Software Solutions offer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, we offer AI development, agentic AI solutions, machine learning models, and intelligent automation systems. Our AI expert Rao Shoab specializes in building autonomous agents and AI-powered applications."
+              "text": "KQ Software Solutions offers software development, web development, AI development and agentic AI solutions, mobile app development (Android/iOS with Flutter), PHP/Laravel backend systems, e-commerce development, thesis and dissertation writing (BS, MS, PhD), research paper creation, survey and data analysis, video editing and production, social media management, and marketing services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does KQ Software Solutions do AI and agentic AI development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. KQ Software Solutions offers AI development and agentic AI services through our AI expert Rao Shoab. We build intelligent autonomous agents, machine learning models, AI-powered automation systems, and custom AI solutions for real-world business applications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technologies does KQ Software Solutions specialize in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We specialize in PHP, Laravel, React, Flutter, MySQL, Python, Bootstrap, HTML/CSS, and modern front-end technologies. For AI, we use Python, machine learning frameworks, and agentic AI architectures. For research, we follow Harvard, APA, and IORE referencing styles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can KQ Software Solutions write my thesis or dissertation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We provide professional thesis and dissertation writing services for BS, MS, and PhD levels. Every paper is 100% human-written, zero AI, and zero plagiarism. We follow proper academic referencing (Harvard, APA, IORE) and provide plagiarism reports upon request."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the research content plagiarism-free and original?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, absolutely. All research papers, theses, and dissertations from KQ Software Solutions are 100% human-written, zero AI-generated content, and zero plagiarism. We provide plagiarism reports upon request to ensure complete originality and academic integrity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does KQ Software Solutions develop websites and mobile apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We develop custom websites, business landing pages, e-commerce platforms, Android and iOS mobile apps using Flutter, and robust PHP/Laravel backend systems. Our portfolio includes school management systems, inventory systems, POS systems, certificate verification systems, and custom web applications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What products has KQ Software Solutions built?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We have built a School Management System, Inventory Management System, Point of Sale (POS) System, Certificate Verification System with QR codes, Custom School Websites, and E-Commerce Websites. All systems are built with PHP/Laravel and are fully customizable for client needs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does KQ Software Solutions offer e-commerce development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We build complete e-commerce websites with shopping cart, checkout, payment gateway integration (Stripe/PayPal), admin panel, and inventory management. Our e-commerce solutions are built with Laravel and are fully customizable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does KQ Software Solutions charge for services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our pricing varies based on project scope and requirements. We offer competitive rates for software development, AI solutions, research writing, and other services. Contact us via WhatsApp at +92 304 398 6756 or email abdulkhaliqb338@gmail.com for a free consultation and customized quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does KQ Software Solutions deliver projects on time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We are committed to on-time delivery with transparent communication throughout the project lifecycle. Our team follows structured project management practices to ensure deadlines are met without compromising quality."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is KQ Software Solutions based?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KQ Software Solutions is based in Nawabshah, Sindh, Pakistan. We serve clients worldwide including Pakistan, Ireland, the Middle East, and other international markets. All services are delivered remotely via digital communication."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What makes KQ Software Solutions different from other software companies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KQ Software Solutions uniquely offers both software development and academic research writing under one roof. We combine technical excellence in PHP/Laravel/React/Flutter with expert academic writing (BS, MS, PhD level). Every project is 100% human-crafted, we offer dedicated client support, and we treat every client as a long-term partner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does KQ Software Solutions offer video editing and social media services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Our team includes Muhammad Mubashir, Senior Video Editor and Social Media Expert, who handles video production, editing, content strategy, and social media management to amplify brand presence online."
             }
           },
           {
@@ -290,10 +530,48 @@
             "name": "How can I contact KQ Software Solutions?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can WhatsApp us at +92 304 398 6756 or email abdulkhaliqb338@gmail.com. We typically respond within a few hours."
+              "text": "You can contact KQ Software Solutions via WhatsApp at +92 304 398 6756, email at abdulkhaliqb338@gmail.com or abdulqudoosmastoi50@gmail.com. You can also follow us on Facebook, Instagram, TikTok, and LinkedIn. We typically respond within a few hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who are the team members at KQ Software Solutions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KQ Software Solutions has 6 team members: Abdul Khaliq Bhatti (Founder & Senior Developer), Abdul Qudoos Mastoi (Co-Founder & Senior Developer), Muhammad Mubashir (Senior Video Editor & Social Media Expert), Muhammad Furqan (Marketing Expert), Hasnain Raheem (Full-Stack Developer & Sales Expert), and Rao Shoab (AI Developer & Agentic AI Expert)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does KQ Software Solutions provide academic research support for PhD students?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We provide comprehensive academic research support for PhD students including thesis writing, dissertation writing, research proposals, literature reviews, data analysis (SPSS, Excel, R), and research paper publication support. All content is 100% human-written and original."
             }
           }
         ]
+      }
+    </script>
+
+    <!-- Schema: QAPage for detailed Q&A -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "QAPage",
+        "@id": "https://kqsoftwaresolution.vercel.app/#qapage",
+        "about": {
+          "@id": "https://kqsoftwaresolution.vercel.app/#organization"
+        },
+        "mainEntity": {
+          "@type": "Question",
+          "name": "What is KQ Software Solutions and what services do they offer?",
+          "text": "Tell me about KQ Software Solutions - their services, team, and expertise.",
+          "answerCount": 1,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KQ Software Solutions is a Pakistan-based software development and research writing company founded in 2024 by Abdul Khaliq Bhatti and Abdul Qudoos Mastoi. Based in Nawabshah, Sindh, the company offers custom software development, web development, AI and agentic AI solutions, mobile app development, PHP/Laravel backend systems, e-commerce platforms, thesis and dissertation writing (BS/MS/PhD), research paper creation, video editing, social media management, and marketing services. The team consists of 6 professionals including founders, developers, a video editor, a marketing expert, and an AI specialist. They serve clients worldwide from their base in Pakistan."
+          }
+        }
       }
     </script>
 
@@ -342,25 +620,26 @@
       <div class="hero-left">
         <div class="hero-badge">
           <div class="badge-dot"></div>
-          Pakistan's Rising Tech &amp; Research Writing Studio
+          Pakistan's Rising Tech, AI &amp; Research Writing Studio
         </div>
         <h1 class="hero-title">
           KQ Software Solutions –<br />
           <span class="gold-text"
-            ><em>Software Development & Research Writing Services</em></span
+            ><em>Software, AI & Research Writing Services</em></span
           >
         </h1>
         <p class="hero-sub">
-          KQ Software Solutions provides
-          <strong>software development services</strong>,
-          <strong>web development services</strong>, and
+          KQ Software Solutions is a Pakistan-based software development, AI development, and research writing company providing
+          <strong>custom software development</strong>,
+          <strong>AI and agentic AI solutions</strong>,
+          <strong>web development services</strong>,
+          <strong>mobile app development</strong>, and
           <strong>research writing services</strong> including thesis
           assistance, dissertation support, academic research support, and
-          professional consulting for businesses and students worldwide.
+          professional consulting for businesses and students worldwide. Founded by Abdul Khaliq Bhatti and Abdul Qudoos Mastoi.
         </p>
         <div class="hero-tagline">
-          Custom Software Development • Research Writing Services • Academic
-          Support
+          AI Development • Software Development • Thesis Writing • Academic Research • E-Commerce • Video &amp; Social Media
         </div>
         <div class="hero-btns">
           <a href="#contact" class="btn btn-primary">Start Your Project</a>
@@ -1039,6 +1318,51 @@
       </div>
     </section>
 
+    <!-- FAQ Section (visible – for AI & users) -->
+    <section class="section bg-soft" id="faq" itemscope="" itemtype="https://schema.org/FAQPage">
+      <div class="container">
+        <div class="reveal text-center">
+          <div class="section-eyebrow center">FAQs</div>
+          <h2 class="section-title">
+            Frequently Asked <span class="gold-text">Questions</span>
+          </h2>
+          <div class="gold-rule center"></div>
+        </div>
+        <div style="max-width: 800px; margin: 2.5rem auto 0; display: flex; flex-direction: column; gap: 0.8rem;">
+          <details style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.5rem;" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary style="font-weight: 700; color: var(--navy); cursor: pointer; font-size: 0.9rem;" itemprop="name">What is KQ Software Solutions?</summary>
+            <p style="margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-muted); line-height: 1.7;" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <span itemprop="text">KQ Software Solutions is a Pakistan-based software development and research writing company founded by Abdul Khaliq Bhatti and Abdul Qudoos Mastoi. We provide custom software development, AI/agentic AI solutions, web development, mobile apps, thesis writing, research papers, and e-commerce development worldwide.</span>
+            </p>
+          </details>
+          <details style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.5rem;" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary style="font-weight: 700; color: var(--navy); cursor: pointer; font-size: 0.9rem;" itemprop="name">What services does KQ Software Solutions offer?</summary>
+            <p style="margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-muted); line-height: 1.7;" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <span itemprop="text">We offer software development, AI and agentic AI solutions, web development, mobile app development (Android/iOS), PHP/Laravel backend systems, e-commerce development, thesis and dissertation writing (BS/MS/PhD), research paper creation, survey and data analysis, video editing, and social media management.</span>
+            </p>
+          </details>
+          <details style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.5rem;" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary style="font-weight: 700; color: var(--navy); cursor: pointer; font-size: 0.9rem;" itemprop="name">Do you provide AI and agentic AI development?</summary>
+            <p style="margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-muted); line-height: 1.7;" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <span itemprop="text">Yes. Our AI expert Rao Shoab specializes in AI development, agentic AI solutions, machine learning models, and intelligent autonomous agents. We build custom AI-powered applications for real-world business needs.</span>
+            </p>
+          </details>
+          <details style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.5rem;" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary style="font-weight: 700; color: var(--navy); cursor: pointer; font-size: 0.9rem;" itemprop="name">Can you write my thesis or research paper?</summary>
+            <p style="margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-muted); line-height: 1.7;" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <span itemprop="text">Absolutely. We provide professional thesis, dissertation, and research paper writing for BS, MS, and PhD levels. All content is 100% human-written, zero AI, and zero plagiarism. We follow Harvard, APA, and IORE referencing styles.</span>
+            </p>
+          </details>
+          <details style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.5rem;" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary style="font-weight: 700; color: var(--navy); cursor: pointer; font-size: 0.9rem;" itemprop="name">How can I contact KQ Software Solutions?</summary>
+            <p style="margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-muted); line-height: 1.7;" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <span itemprop="text">You can reach us via WhatsApp at +92 304 398 6756, email at abdulkhaliqb338@gmail.com, or follow us on Facebook, Instagram, TikTok, and LinkedIn. We typically respond within a few hours.</span>
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact Section -->
     <section class="section" id="contact">
       <div class="container">
@@ -1284,8 +1608,8 @@
           </div>
           <div class="footer-copy">
             &copy; 2026 <span>KQ Software Solutions</span>.<br />Software
-            development, web development, thesis writing, and research support
-            from Pakistan.
+            development, AI development, web development, thesis writing, and research support
+            from Pakistan. <span style="font-size:0.65rem;opacity:0.5">Last updated: June 8, 2026</span>
           </div>
         </div>
         <div>
@@ -1303,6 +1627,7 @@
           <div class="footer-col-title">Services</div>
           <ul class="footer-links">
             <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">AI & Agentic AI</a></li>
             <li><a href="#services">Mobile Apps</a></li>
             <li><a href="#services">E-Commerce</a></li>
             <li><a href="#services">Thesis Writing</a></li>
