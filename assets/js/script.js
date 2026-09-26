@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tags: ["PHP Developer", "Research Writer", "Researcher"],
       bio: "Leading development with deep expertise in PHP, web architecture, and academic research. Passionate about building scalable solutions and original research content.",
       email: "abdulkhaliqb338@gmail.com",
-      phone: "+92 304 398 6756",
+      phone: "+92 305 395 6628",
     },
     "abdul-qudoos-cofounder": {
       name: "Abdul Qudoos Mastoi",
@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tags: ["Laravel Developer", "Researcher", "Research Writer"],
       bio: "Co-founder driving innovation in Laravel development and academic research. Expert in backend systems and delivering plagiarism-free research papers.",
       email: "abdulqudoosmastoi50@gmail.com",
-      phone: "+92 304 398 6756",
+      phone: "+92 305 395 6628",
     },
     "muhammad-mubashir-creative": {
       name: "Muhammad Mubashir",
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tags: ["Video Editing", "Social Media", "Content Strategy"],
       bio: "Creative force behind our visual content. Expert in video production, editing, and social media strategy to amplify your brand's digital presence.",
       email: "mubashir@kqsoftwaresolutions.com",
-      phone: "+92 304 398 6756",
+      phone: "+92 305 395 6628",
     },
     "muhammad-furqan-marketing": {
       name: "Muhammad Furqan",
@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tags: ["Marketing", "Content Strategy", "Branding"],
       bio: "Creative marketing strategist driving brand growth and digital presence with innovative campaigns.",
       email: "furqan@kqsoftwaresolutions.com",
-      phone: "+92 304 398 6756",
+      phone: "+92 305 395 6628",
     },
     "hasnain-raheem-fullstack": {
       name: "Hasnain Raheem",
@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {
       ],
       bio: "Recent IT graduate with hands-on experience in web application development and data analytics. Meta-certified Full-Stack developer with strong skills in web development, data-driven decision making, and problem-solving.",
       email: "hasnain@kqsoftwaresolutions.com",
-      phone: "+92 304 398 6756",
+      phone: "+92 305 395 6628",
     },
     "rao-shoab-ai-developer": {
       name: "Rao Shoab",
@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", function () {
       tags: ["AI Development", "Agentic AI", "Machine Learning", "Python"],
       bio: "Expert in AI development and agentic AI systems. Specializing in building intelligent autonomous agents, machine learning models, and AI-powered solutions for real-world applications across industries.",
       email: "raoshoab@kqsoftwaresolutions.com",
-      phone: "+92 304 398 6756",
+      phone: "+92 305 395 6628",
     },
   };
 
@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", function () {
       '<a href="mailto:' +
       member.email +
       '" class="btn btn-primary" style="padding:10px 22px;font-size:0.7rem"><i class="fas fa-envelope"></i> Email</a>' +
-      '<a href="https://wa.me/923043986756" class="btn btn-gold" style="padding:10px 22px;font-size:0.7rem"><i class="fab fa-whatsapp"></i> WhatsApp</a>' +
+      '<a href="https://wa.me/923053956628" class="btn btn-gold" style="padding:10px 22px;font-size:0.7rem"><i class="fab fa-whatsapp"></i> WhatsApp</a>' +
       "</div>" +
       "</div>";
 
@@ -152,16 +152,39 @@ document.addEventListener("DOMContentLoaded", function () {
   const navLinks = document.getElementById("navLinks");
 
   if (navToggle && navLinks) {
+    navToggle.setAttribute("aria-expanded", "false");
     navToggle.addEventListener("click", function () {
-      this.classList.toggle("active");
-      navLinks.classList.toggle("active");
+      const isOpen = navLinks.classList.toggle("active");
+      this.classList.toggle("active", isOpen);
+      this.setAttribute("aria-expanded", String(isOpen));
+      document.body.classList.toggle("menu-open", isOpen);
     });
 
-    navLinks.querySelectorAll("a").forEach(function (link) {
+    document.querySelectorAll(".nav-dropdown > a").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        if (window.innerWidth <= 900) {
+          e.preventDefault();
+          this.parentElement.classList.toggle("mobile-open");
+        }
+      });
+    });
+
+    navLinks.querySelectorAll("a:not(.nav-dropdown > a)").forEach(function (link) {
       link.addEventListener("click", function () {
         navToggle.classList.remove("active");
         navLinks.classList.remove("active");
+        document.body.classList.remove("menu-open");
+        navToggle.setAttribute("aria-expanded", "false");
       });
+    });
+
+    document.addEventListener("click", function (e) {
+      if (window.innerWidth <= 900 && navLinks.classList.contains("active") && !navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+        navToggle.classList.remove("active");
+        navLinks.classList.remove("active");
+        document.body.classList.remove("menu-open");
+        navToggle.setAttribute("aria-expanded", "false");
+      }
     });
   }
 
@@ -219,6 +242,18 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // ─── Budget selector ───
+  // Keep the form fast and privacy-friendly by avoiding a client-side IP lookup.
+  const budgetSelect = document.getElementById("budgetSelect");
+  if (budgetSelect) {
+    budgetSelect.innerHTML =
+      '<option value="">Select your budget (USD)</option>' +
+      '<option value="Less than 100">Less than 100 USD</option>' +
+      '<option value="100-500">100 - 500 USD</option>' +
+      '<option value="500-1000">500 - 1000 USD</option>' +
+      '<option value="1000+">1000+ USD</option>';
+  }
+
   // ─── Contact form ───
   const contactForm = document.getElementById("contactForm");
 
@@ -228,20 +263,33 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const btn = contactForm.querySelector('button[type="submit"]');
       const originalText = btn.innerHTML;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Redirecting to WhatsApp...';
       btn.disabled = true;
 
-      setTimeout(function () {
-        btn.innerHTML = '<i class="fas fa-check-circle"></i> Message Sent!';
-        btn.style.background = "linear-gradient(135deg, #22c55e, #16a34a)";
+      // Extract form values
+      const name = contactForm.querySelector('input[type="text"]').value;
+      const email = contactForm.querySelector('input[type="email"]').value;
+      const budget = budgetSelect ? budgetSelect.value : "N/A";
+      const service = contactForm.querySelector('select:not(#budgetSelect)').value;
+      const message = contactForm.querySelector('textarea').value;
 
-        setTimeout(function () {
-          contactForm.reset();
-          btn.innerHTML = originalText;
-          btn.style.background = "";
-          btn.disabled = false;
-        }, 2500);
-      }, 1500);
+      // Format WhatsApp message
+      const waNumber = "923053956628";
+      let waText = "Hello KQ Software Solutions, I would like to discuss a project with you.\n\n";
+      waText += "*Name:* " + name + "\n";
+      waText += "*Email:* " + email + "\n";
+      waText += "*Budget:* " + budget + "\n";
+      waText += "*Service:* " + service + "\n";
+      waText += "*Message:* " + message;
+      
+      const waLink = "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(waText);
+
+      setTimeout(function () {
+        window.open(waLink, '_blank');
+        contactForm.reset();
+        btn.innerHTML = originalText;
+        btn.disabled = false;
+      }, 1000);
     });
   }
 });
